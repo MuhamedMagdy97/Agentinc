@@ -2,8 +2,8 @@
 
 > **Read this + `AGENTS.md` at the start of every session** to restore full context with minimal tokens. Never store secrets, tokens, or personal emails in `memory/`.
 
-## Current State (2026-12-08)
-- **GitHub Origin:** `https://github.com/Crazyhorror/AgentInc` (`main` at `5170636` before docs/memory commit).
+## Current State (2026-12-09)
+- **GitHub Origin:** `https://github.com/MuhamedMagdy97/Agentinc` (`main` contains the local project history plus the destination repo's initial README commit).
 - **Primary Live Runner:** **Claude Code CLI (`claude` v2.1.302)** is installed and authenticated (`claude.ai` subscription) on this machine; `agy` CLI is **not** installed.
 - **Last Verified Checks:**
   - `npm.cmd run build` (`tsc --noEmit && vite build`) — passed.

@@ -12,3 +12,6 @@
 
 ## 2026-12-08 — Git Hygiene for `company-workspace/`
 - **Decision:** Keep runtime agent-generated outputs in `company-workspace/` unstaged when committing application code (`server/`, `shared/`, `src/`, `docs/`, `memory/`, `AGENTS.md`).
+
+## 2026-12-09 — GitHub Repository Migration
+- **Decision:** Point `origin` at `https://github.com/MuhamedMagdy97/Agentinc` and preserve the destination repository's initial README commit by merging the unrelated histories into local `main`.
